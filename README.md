@@ -1,15 +1,17 @@
-# My TV — atualizações
+# Myflix — atualizações
 
-Distribuição das versões do aplicativo My TV para Android TV e Google TV.
+Canal oficial de distribuição do Myflix para Android TV e Google TV. O nome do repositório foi mantido para preservar os links existentes.
 
-## Instalar
+[Baixar a versão mais recente](https://github.com/jferkkj0003-sketch/MyTV-atualizacoes/releases/latest)
 
-Abra [a versão mais recente](https://github.com/jferkkj0003-sketch/MyTV-atualizacoes/releases/latest) e baixe o APK. A partir da versão 1.9.4, o aplicativo já consulta este canal para oferecer novas atualizações. A instalação depende da confirmação do usuário na TV.
+A partir do Myflix 0.2.9, o aplicativo consulta este canal sem pedir o endereço do repositório. A instalação de cada atualização depende da confirmação na TV.
 
-Atualize por cima da versão existente para preservar as configurações. Não é necessário desinstalar.
+## Migração do My TV
 
-## O que é publicado
+O Myflix usa o pacote `br.com.fernandes.myflix` e é instalado separadamente do antigo My TV. Não desinstale o aplicativo antigo antes de guardar suas configurações. As versões antigas permanecem no histórico de releases.
 
-Cada versão inclui o APK e o arquivo `versao.json`, com número de versão, tamanho e SHA-256. As versões usam a mesma assinatura do My TV instalado nas TVs do proprietário. Este repositório não contém chaves de assinatura, senhas, backups pessoais nem listas de conteúdo.
+## Distribuição
 
-O My TV é uma personalização do Saimo TV, sob licença MIT. Os créditos e a licença original estão preservados. O código desta personalização é mantido separadamente pelo proprietário, e este repositório é destinado à distribuição.
+Cada release inclui o APK assinado, o arquivo `versao.json` com pacote, versão, tamanho e SHA-256 e a licença MIT. Não são publicados listas, credenciais, backups nem chaves de assinatura.
+
+O código é mantido em TV-AO-VIVO. Derivado do Saimo TV sob licença MIT, com créditos e licença preservados.
